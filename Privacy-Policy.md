@@ -12,5 +12,5 @@
   * Dynamic bookmarks stored by the User (bookmarks with a replaceable URL field).
 * Some non-personal data is stored in the Browser only.
   * Explicit extension configuration by the User.
-* Some non-personal data is stored in the Browser, which the Browser may synchronize to linked devices.
+* Some non-personal data is stored in the Browser, which the Browser may synchronise to linked devices.
   * Explicit extension configuration by the User.
