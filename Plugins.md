@@ -24,7 +24,7 @@ Highlighter code may be modified for increased performance or efficiency on a pa
 
 ### Startup
 
-- Register its extension ID with Mark My Search
+- Register the extension ID with Mark My Search
 - Register a _handled URL filter_ that will match all URLs handled by the Flavour, linking to its extension ID
 
 ### Execution
