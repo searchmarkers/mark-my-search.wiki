@@ -10,21 +10,25 @@ See ideas and existing plugins on the [Plugin Roadmap](https://github.com/orgs/s
 
 ## Prerequisites
 
-WIP
-
 - Plugins must use an icon which is _different in shape_ from the MMS icon, to make sure they are easily distinguished. Use of an icon similar to that of another plugin which provides different functionality should be avoided.
 
   An icon already in use by a different plugin is not allowed, unless that plugin has been __discontinued__, in which case it can be used subject to the terms of its license.
 
   Use of a similar colour scheme is encouraged to visually group plugins with the main extension, but is not necessary.
 
+- WIP
+
 ## Documentation
 
-### User Interfaces
+### Toolbar
 
-#### Toolbar
+Plugins may extend or modify Mark My Search's toolbar, to provide additional actions, make it more accessible, or simply give it a makeover.
 
-#### Context Menu
+__API__
+
+- :construction: Not yet available
+
+### Context Menu
 
 Plugins may provide context menu items. A primary advantage of separate extensions is that, where an extension provides only one menu item, it can be listed in the first layer rather than being nested.
 
@@ -34,15 +38,29 @@ Context menu items should be directly related to the primary function of the plu
 
 Please provide a quick access key for each of your items with `&`, as this enables users to rapidly access functions without having to scan through the context menu. For example, a name of "&Highlight Selection" results in an item labelled _<u>H</u>ighlight Selection_ which can be activated by typing H.
 
-#### Popup
+__API__
+
+- Plugins cannot modify or respond to built-in context menu items.
+
+### Popup
 
 Plugins may provide their own popup. This is only encouraged for cases where a popup can be used to expose the primary function of the plugin. The primary advantage of this is it will be isolated from other content, and have its own dedicated action button (toolbar popup button) with the plugin's icon.
 
-#### Options
+__API__
+
+- Plugins cannot modify or respond to the built-in popup.
+
+### Options
 
 Plugins can read MMS options to fine-tune their functions.
 
 If dedicated options are needed, plugins should present a page using the MMS page-build system for consistency and ease of development, as well as built-in support for considerations like accessibility.
+
+__API__
+
+- :construction: Not yet available
+
+### Documentation under construction
 
 ## MMS Flavours
 
