@@ -6,7 +6,7 @@ This page is intended to be a community resource that, hopefully, will inspire o
 
 See ideas and existing plugins on the [Plugin Roadmap](https://github.com/orgs/searchmarkers/projects/1)
 
-🚧 __No plugin API currently exists, nor have any plugins been attempted. Work is planned to begin in mid 2023.__ 🚧 
+🚧 __No plugin API currently exists, nor have any plugins been attempted. Work is planned to begin mid 2023.__ 🚧 
 
 ## Requirements
 
@@ -16,7 +16,7 @@ WIP
 
   An icon already in use by a different Flavour is not allowed, unless that Flavour has been __discontinued__, in which case it can be used subject to the terms of its license.
 
-  Use of a similar colour scheme is encouraged to help visually group plugins with Mark My Search itself, but is not necessary.
+  Use of a similar colour scheme is encouraged to visually group plugins with the main extension, but is not necessary.
 
 ## Documentation
 
@@ -26,9 +26,13 @@ WIP
 
 #### Context Menu
 
-Flavours may be used to provide their own context menu items. A primary advantage of separate extensions is that their menu items can be listed in the first layer, rather than being nested.
+Flavours may provide context menu items. A primary advantage of separate extensions is that, where an extension provides only one menu item, it can be listed in the first layer rather than being nested.
 
-It is recommended that 
+It is recommended that you provide one context menu item for this reason, and only if needed. Other items can be provided, but they should all be related.
+
+Context menu items should be directly related to the primary function of the Flavour. They should be strongly associated if multiple are provided, as they will be grouped under the extension's item.
+
+Please provide a quick access key for each of your items with `&`, as this enables users to rapidly access functions without having to scan through the context menu. For example, a name of "&Highlight Selection" results in an item labelled _<u>H</u>ighlight Selection_ which can be activated by typing H.
 
 #### Popup
 
