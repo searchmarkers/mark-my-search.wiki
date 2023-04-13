@@ -8,7 +8,7 @@ See ideas and existing plugins on the [Plugin Roadmap](https://github.com/orgs/s
 
 🚧 __No plugin API currently exists, nor have any plugins been attempted. Work is planned to begin mid 2023.__ 🚧 
 
-## Requirements
+## Prerequisites
 
 WIP
 
@@ -36,13 +36,13 @@ Please provide a quick access key for each of your items with `&`, as this enabl
 
 #### Popup
 
-Flavours
+Plugins may provide their own popup. This is only encouraged for cases where a popup can be used to expose the primary function of the plugin. The primary advantage of this is it will be isolated from other content, and have its own dedicated action button (toolbar popup button) with the plugin's icon.
 
 #### Options
 
-Flavours can read MMS options to fine-tune their functions.
+Plugins can read MMS options to fine-tune their functions.
 
-If dedicated options are needed, Flavours should present a page using the MMS page-build system for consistency and ease of development, as well as built-in support for considerations like accessibility.
+If dedicated options are needed, plugins should present a page using the MMS page-build system for consistency and ease of development, as well as built-in support for considerations like accessibility.
 
 ## MMS Flavours
 
