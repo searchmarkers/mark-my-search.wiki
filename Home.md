@@ -2,6 +2,8 @@
 
 Welcome to the Mark My Search wiki!
 
-Currently its main purpose is to house the privacy policy, required on platforms such as the Chrome Web Store.
+Its main purpose is to house the privacy policy, required on platforms such as the Chrome Web Store.
 
-It will also become the primary source of documentation for Mark My Search, its development, and its upcoming _plugins_ ecosystem.
+It also contains a page about Plugins, an idea which will be revisited in the future.
+
+NOTE: This wiki will soon be **deprecated**, as the [website](https://markmysearch.ator.systems) is planned to host all documentation.
